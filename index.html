@@ -190,6 +190,13 @@
   .cert h4{font-family:var(--serif);font-weight:600;font-size:1.3rem;line-height:1.35;margin:8px 0 12px}
   .cert p{color:#c3c9db;font-size:.97rem;line-height:1.7}
 
+  /* LEADERSHIP */
+  .lead .thumb{position:relative;aspect-ratio:4/3}
+  .lead .thumb img{width:100%;height:100%;max-height:none;object-fit:cover}
+  .lead .more{position:absolute;right:10px;bottom:10px;background:rgba(11,16,32,.85);color:var(--text);font:500 .75rem var(--mono);padding:5px 10px;border-radius:8px;border:1px solid var(--line)}
+  .lead .tag{display:inline-block;align-self:flex-start;font-family:var(--mono);font-size:.7rem;padding:4px 10px;border-radius:6px;background:rgba(94,211,196,.14);color:var(--accent2);letter-spacing:.5px;text-transform:uppercase;margin-bottom:10px}
+  .ev .gal .ph img{object-position:center 30%}
+
   /* CONTACT */
   .contact{text-align:center;padding:120px 6vw;background:radial-gradient(ellipse at center,rgba(141,123,255,.12),transparent 65%);max-width:none}
   .contact h2{font-size:clamp(2.2rem,5vw,3.8rem)}
@@ -232,6 +239,7 @@
     <a href="#skills">Skills</a>
     <a href="#awards">Awards</a>
     <a href="#events">Events</a>
+    <a href="#leadership">Leadership</a>
     <a href="#certificates">Certificates</a>
     <a href="#contact">Contact</a>
   </div>
@@ -432,7 +440,7 @@
 
 <!-- AWARDS -->
 <section id="awards">
-  <div class="sec-head rv"><span class="sec-num">05</span><h2>Honors & Leadership</h2><span class="rule"></span></div>
+  <div class="sec-head rv"><span class="sec-num">05</span><h2>Honors & Awards</h2><span class="rule"></span></div>
   <div class="awards">
     <div class="aw rv"><span class="yr">2022</span><div class="star">★</div><h4>NST Fellowship</h4><p>Ministry of Science and Technology, Bangladesh, for M.S. research.</p></div>
     <div class="aw rv"><span class="yr">B.Sc.</span><div class="star">★</div><h4>JU Merit Scholarship</h4><p>Awarded for academic excellence in the B.Sc. program, Jahangirnagar University.</p></div>
@@ -441,13 +449,7 @@
     <div class="aw rv"><span class="yr">2023</span><div class="star">✦</div><h4>IAAC Pre-Finalist</h4><p>International Astronomy and Astrophysics Competition.</p></div>
   </div>
 
-  <ul class="list rv" style="margin-top:50px">
-    <li><span><b>Organizing Secretary</b> — Meherpur District Student Welfare Association, JU (2022–2023)</span></li>
-    <li><span><b>Member</b> — Jahangirnagar University Science Club (2019–2022)</span></li>
-    <li><span><b>Ex-Coordinator</b> — The Hunger Project, Gangni, Meherpur, Jashore Region (2020–2021)</span></li>
-    <li><span><b>Founder</b> — Changeteambd, Gangni, Meherpur</span></li>
-    <li><span><b>Member, Sponsorship & Advertising Committee</b> — 5th Reunion 2021, Dept. of Mathematics, JU</span></li>
-  </ul>
+
 </section>
 
 <!-- EVENTS -->
@@ -456,9 +458,19 @@
   <div id="eventList"></div>
 </section>
 
+<!-- LEADERSHIP -->
+<section id="leadership">
+  <div class="sec-head rv"><span class="sec-num">07</span><h2>Leadership & Community</h2><span class="rule"></span></div>
+  <div class="certs" id="leadGrid"></div>
+  <ul class="list rv" style="max-width:920px;margin:36px auto 0">
+    <li><span><b>Member</b> — Jahangirnagar University Science Club (2019–2022)</span></li>
+    <li><span><b>Member, Sponsorship & Advertising Committee</b> — 5th Reunion 2021, Dept. of Mathematics, JU</span></li>
+  </ul>
+</section>
+
 <!-- CERTIFICATES -->
 <section id="certificates">
-  <div class="sec-head rv"><span class="sec-num">07</span><h2>Certificates</h2><span class="rule"></span></div>
+  <div class="sec-head rv"><span class="sec-num">08</span><h2>Certificates</h2><span class="rule"></span></div>
   <div class="filters rv" id="certFilters">
     <button class="on" data-f="all">All</button>
     <button data-f="research">Research & Conferences</button>
@@ -550,16 +562,61 @@ links.querySelectorAll('a').forEach(a=>a.onclick=()=>{links.classList.remove('op
    ===================================================================== */
 const EVENTS = [
   {
-    day: "DD", month: "MON 2026",            // যেমন: day:"15", month:"NOV 2026"
-    title: "Seminar on Outcome-Based Education (OBE) Curriculum",
+    day: "", month: "",                      // তারিখ জানলে বসান, যেমন: day:"15", month:"NOV 2026"
+    title: "A Session on Outcome-Based Education (OBE): Basic Concepts and Uses",
     role: "Speaker",
     org: "European University of Bangladesh",
-    place: "Gabtoli, Dhaka",
-    desc: "Delivered a talk on designing and implementing an Outcome-Based Education curriculum: aligning course outcomes (COs) with program outcomes (POs), outcome-oriented assessment design, and practical strategies for faculty.",
-    photos: ["events/obe-1.jpg", "events/obe-2.jpg", "events/obe-3.jpg"]
+    place: "Department of Mathematics",
+    desc: "Conducted a faculty session on Outcome-Based Education, covering traditional vs. OBE approaches, Program Outcomes (PO/PLO), Course Outcomes (CO/CLO), Bloom's taxonomy domains, CLO–PO mapping, assessment alignment, and question design and attainment. Received a crest of appreciation from the department.",
+    photos: ["events/obe-title.jpg", "events/obe-contents.jpg", "events/obe-talk-1.jpg", "events/obe-talk-2.jpg", "events/obe-crest.jpg"]
+  },
+  {
+    day: "", month: "2026",
+    title: "EUB Math Quiz 2026",
+    role: "Organizing Committee Member",
+    org: "European University of Bangladesh",
+    place: "Prize-Giving Ceremony",
+    desc: "Served as a member of the organizing committee of EUB Math Quiz 2026, organized by the Department of Mathematics, from planning and conducting the quiz to the prize-giving ceremony celebrating the winners.",
+    photos: ["events/mathquiz-1.jpg", "events/mathquiz-3.jpg", "events/mathquiz-4.jpg", "events/mathquiz-2.jpg"]
+  },
+  {
+    day: "10", month: "MAR 2020",
+    title: "Satellite Remote Sensing for Investigative Reporting",
+    role: "Participant",
+    org: "Institute of Remote Sensing and GIS, Jahangirnagar University",
+    place: "Dhaka",
+    desc: "Completed a one-day training workshop on using satellite remote sensing for investigative reporting, and received the certificate of participation at the closing session.",
+    photos: ["events/remote-sensing-2.jpg", "events/remote-sensing-1.jpg"]
   }
   // নতুন ইভেন্ট যোগ করতে উপরের { ... } ব্লকটা কপি করে কমা দিয়ে এখানে বসান
 ];
+
+/* =====================================================================
+   LEADERSHIP & COMMUNITY — ছবি "events" ফোল্ডারে রাখুন।
+   ===================================================================== */
+const LEAD = [
+  {tag:"Founder", kind:"Gangni, Meherpur",
+   title:"Changeteambd",
+   desc:"Founded Changeteambd, a youth-led volunteer initiative in Gangni, Meherpur, running community and educational programs for local children with a team of student volunteers.",
+   photos:["events/changeteam-4.jpg","events/changeteam-3.jpg","events/changeteam-2.jpg","events/changeteam-1.jpg"]},
+  {tag:"Member", kind:"Jahangirnagar University · 2019–2020",
+   title:"Jahangirnagar University Press Club",
+   desc:"Member of the Jahangirnagar University Press Club, serving as University Representative for the Daily Jobabdihi and Desher Gorjon.",
+   photos:["events/ju-pressclub.jpg"]},
+  {tag:"Organizing Secretary", kind:"Jahangirnagar University · 2022–2023",
+   title:"Meherpur District Student Welfare Association, JU",
+   desc:"Served as Organizing Secretary of the association of Jahangirnagar University students from Meherpur District, helping organize its programs including the reception of newly admitted students.",
+   photos:["events/meherpur-dswa.jpg"]},
+  {tag:"Ex-Coordinator", kind:"Gangni, Meherpur · Jashore Region · 2020–2021",
+   title:"The Hunger Project",
+   desc:"Coordinated youth volunteer activities of The Hunger Project in Gangni, Meherpur, working with local community members and fellow volunteers.",
+   photos:["events/hunger-project.jpg"]},
+  {tag:"Volunteer", kind:"Gangni, Meherpur",
+   title:"Social Awareness Human Chain",
+   desc:"Took part in a human chain organized by conscious students of Meherpur District to raise social awareness and demand justice against sexual violence. The program was covered in a local newspaper.",
+   photos:["events/volunteer-humanchain.jpg","events/volunteer-news.jpg"]}
+];
+
 
 
 /* =====================================================================
@@ -622,7 +679,7 @@ EVENTS.forEach((e, ei) => {
   el.className = 'ev rv';
   el.innerHTML = `
     <div class="ev-top">
-      <div class="ev-date"><b>${e.day}</b><small>${e.month}</small></div>
+      ${e.day || e.month ? `<div class="ev-date"><b>${e.day || '★'}</b><small>${e.month}</small></div>` : ''}
       <div>
         <span class="role">${e.role}</span>
         <h4>${e.title}</h4>
@@ -640,6 +697,15 @@ EVENTS.forEach((e, ei) => {
   evList.appendChild(el);
 });
 
+const leadGrid = document.getElementById('leadGrid');
+LEAD.forEach((c, i) => {
+  const el = document.createElement('article');
+  el.className = 'cert lead rv'; el.dataset.i = i;
+  el.innerHTML = `<div class="thumb"><img src="${c.photos[0]}" alt="${c.title}" loading="lazy">${c.photos.length > 1 ? `<span class="more">+${c.photos.length - 1} photos</span>` : ''}</div>
+    <div class="info"><span class="tag">${c.tag}</span><div class="k">${c.kind}</div><h4>${c.title}</h4><p>${c.desc}</p><span class="open">View photos ↗</span></div>`;
+  leadGrid.appendChild(el);
+});
+
 /* Lightbox */
 const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
 let cur = [], caps = [], idx = 0;
@@ -649,6 +715,10 @@ certGrid.addEventListener('click', ev => {
   const vis = [...certGrid.querySelectorAll('.cert:not(.hide)')];
   cur = vis.map(v => CERTS[v.dataset.i].img); caps = vis.map(v => CERTS[v.dataset.i].title);
   idx = vis.indexOf(c); show(); lb.classList.add('open');
+});
+leadGrid.addEventListener('click', ev => {
+  const c = ev.target.closest('.lead'); if(!c) return;
+  const L = LEAD[c.dataset.i]; cur = L.photos; caps = L.photos.map(() => L.title); idx = 0; show(); lb.classList.add('open');
 });
 evList.addEventListener('click', ev => {
   const ph = ev.target.closest('.ph'); if(!ph || ph.dataset.p === undefined) return;
